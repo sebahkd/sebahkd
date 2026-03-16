@@ -24,32 +24,7 @@ Diseño de agentes inteligentes para normalizar información usando **Smart Data
 
 ## 🛠 Tecnologías
 
-**Lenguajes**
-
-Python
-C++
-C
-Java
-
-**Inteligencia Artificial / Visión**
-
-OpenCV
-PyTorch
-NumPy
-Computer Vision
-
-**Datos y análisis**
-
-Pandas
-Machine Learning
-Simulación y analítica de datos
-
-**Sistemas**
-
-Linux
-Docker
-Git
-Embedded systems (ESP32 / microcontroladores)
+![Skills](https://skillicons.dev/icons?i=python,cpp,opencv,pytorch,docker,linux,git,java)
 
 ---
 
